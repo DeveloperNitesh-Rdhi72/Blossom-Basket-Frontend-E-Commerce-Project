@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&display=swap');
+
+
+.product-list {
+    color: #ffffff;
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    font-family: "Playfair Display", serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 2rem;
+}
+
+@media (max-width: 400px) {
+    .product-list{
+        font-size: 1.5rem;
+    }
+}
+
+.product-list p {
+    font-family: "Birthstone", cursive;
+    font-size: 1.5rem;
+    letter-spacing: 5px;
+}

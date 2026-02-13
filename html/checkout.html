@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower shop</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/shop.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="stylesheet" href="../css/cart1.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+    <link rel="icon" type="image/png" href="../home-img/flower-pot.png">
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="../index.html">
+            <span>Shop name</span>
+        </a>
+        <div id="navbar">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="#" class="active"><i class="fa-solid fa-cart-shopping"></i></a></li>
+            </ul>
+        </div>
+        <div class="cart-bar">
+            <a href="cart1.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <i class="fa-solid fa-bars menu"></i>
+        </div>
+    </section>
+
+    <section id="menu-bar">
+        <div id="navbar">
+            <i class="fa-solid fa-xmark cut"></i>
+            <ul>
+                <li><a href="../index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+    </section>
+
+    <section class="title">
+        <p>Checkout</p>
+        <p class="p2">Where flowers are our inspiration</p>
+    </section>
+
+    <section class="form">
+        <form class="flex">
+            <div class="width mnkst-irt">
+                <h1>Billing details</h1>
+                <div class="flex fle-wdth">
+                    <div class="flex-column fle-wdth">
+                        <span class="text pn" data-common="pn">First name *</span>
+                        <input type="text" class="input" id = "FN">
+                    </div>
+                    <div class="flex-column fle-wdth">
+                        <span class="text">Last name *</span>
+                        <input type="text" class="input" id="LN">
+                    </div>
+                </div>
+                <div class="flex-column">
+                    <span class="text">Company name (optional)</span>
+                    <input type="text" class="input">
+                </div>
+                <div class="flex-column">
+                    <span class="text">Country / Region *</span>
+                    <input type="text" class="input" id="CR">
+                </div>
+                <div class="flex-column">
+                    <span class="text">Street address *</span>
+                    <input type="text" placeholder="House number and street name" class="input" id="HN">
+                    <input type="text" placeholder="Apartment, suit, unit, etc. (optional)" class="input" id="AS">
+
+                </div>
+                <div class="flex-column">
+                    <span class="text">Town / City *</span>
+                    <input type="text" class="input" id="TC">
+                </div>
+                <div class="flex-column">
+                    <span class="text">State *</span>
+                    <input type="text" class="input" id="ST">
+                </div>
+                <div class="flex-column">
+                    <span class="text">PIN code *</span>
+                    <input type="number" class="input" id="PC">
+                </div>
+                <div class="flex-column">
+                    <span class="text">Phone *</span>
+                    <input type="number" class="input" id="PO">
+                </div>
+                <div class="flex-column">
+                    <span class="text">Email address *</span>
+                    <input type="email" class="input" id="EA">
+                </div>
+                <div class="che-cre">
+                    <input type="checkbox">
+                    <span class="text">Create an account?</span>
+                </div>
+            </div>
+            <div class="width cz-no">
+                <div class="che-shi">
+                    <input type="checkbox">
+                    <h1>Ship to a different address?</h1>
+                </div>
+                <div>
+                    <span>Order notes (optional)</span>
+                    <textarea placeholder="Notes about your order, e.g. speacial notes for delivery."
+                        class="texinp textarea"></textarea>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <section class="order-detail">
+    </section>
+
+    <section class="payment">
+        <div>
+            <input type="radio" class="radio">
+            <span>Direct bank transfer</span>
+        </div>
+        <div class="hr"></div>
+        <div>
+            <input type="radio" class="radio">
+            <span>Check payments</span>
+        </div>
+        <div class="hr"></div>
+        <div>
+            <input type="radio" class="radio">
+            <span>Cash on delivery</span>
+        </div>
+        <div class="hr"></div>
+        <div>
+            <input type="radio" class="radio">
+            <span>PayPal</span>
+        </div>
+        <div class="hr"></div>
+        <button class="place-order">
+            Place Order
+        </button>
+    </section>
+
+    <section id="footer">
+        <div class="cust-serv">
+            <span>Customer Service</span>
+            <ul>
+                <li><a href="#">Help & Contact Us</a></li>
+                <li><a href="#">Returns & Refunds</a></li>
+                <li><a href="#">Online Stores</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </div>
+        <div class="company">
+            <span>company</span>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Order Tracking</a></li>
+                <li><a href="#">FAQ Page</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </div>
+        <div class="social-media">
+            <span>Social Media</span>
+            <ul>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Tumblr</a></li>
+                <li><a href="#">Pinterest</a></li>
+            </ul>
+        </div>
+        <div class="archive">
+            <span>Archive</span>
+            <ul>
+                <li><a href="#">Designer Shoes</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Feature Index</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Help & Support</a></li>
+            </ul>
+        </div>
+        <hr>
+        <div class="copy-pay-link">
+            <div class="copy">© 2026 Qode Interactive, All Rights Reserved || design and developed by
+                <a href="https://github.com/DeveloperNitesh-Rdhi72" target="_blank"><span>@developerNitesh</span></a>
+            </div>
+            <div class="pay"><img src="../home-img/pay.png" alt=""></div>
+            <div class="links">
+                <a href="https://www.instagram.com" target="_blank"><span>INSTAGRAM</span></a>
+                <a href="https://www.facebook.com" target="_blank">
+                    <span>FACEBOOK</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="pop-up show-popup">
+        <div class="pop-cont">
+            <h1>Order placed successfully!!</h1>
+            <a href="shop.html"><button class="go-to-shop">go to shop</button></a>
+        </div>
+    </section>
+
+    <script src="../js/checkout.js"></script>
+    
+</body>
+
+</html>

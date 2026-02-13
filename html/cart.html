@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower shop</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/shop.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="icon" type="image/png" href="../home-img/flower-pot.png">
+</head>
+
+<body>
+
+    <video class="bg-video" autoplay muted loop playsinline src="../home-img/shop-page-bg-video.mp4"></video>
+
+    <section id="header">
+        <a href="../index.html">
+        <span>Shop name</span>
+        </a>
+        <div id="navbar">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="cart1.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+            </ul>
+        </div>
+        <div class="cart-bar">
+            <a href="cart1.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <i class="fa-solid fa-bars menu"></i>
+        </div>
+    </section>
+
+    <section id="menu-bar">
+        <div id="navbar">
+            <i class="fa-solid fa-xmark cut"></i>
+            <ul>
+                <li><a href="../index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+    </section>
+
+    <section class="pro-detail">
+        <div class="product-imgs">
+        </div>
+        <div class="product-detail">
+            <div class="name-price">
+                <h1>Product name</h1>
+                <span id="rokda">$159</span>
+            </div>
+            <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Mauris in
+                erat justo. Nullam ac urna eu felis dapibus condimentum sit amet a augue. Sed non neque elit. Sed ut
+                imperdiet nisi. Proin condimentum fermentum nunc.</p>
+            <div class="input-button">
+                <input type="number" placeholder="Quantity" class="quty">
+                <button class="addingPro">add to cart</button>
+            </div>
+            <div class="s-c-k">
+                <p id="sku"><span>SKU: </span>7555</p>
+                <p id="cago"><span>Categories: </span>Popular, Winter</p>
+                <p><span>Tags: </span>Llilies, Roses</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="description-additional-info-reviews">
+        <div class="sec">
+            <span class="op opened" id="des">description</span>
+            <span class="op" id="add">additional information</span>
+            <span class="op" id="rev">reviews</span>
+        </div>
+        <div class="sec-text">
+            <h2>The power of flowers</h2>
+            <p>Aliquam lorem ante, dapibus in, viverra quis, feugiat a, tellus. Phasellus viverra nulla ut metus varius
+                laoreet. Quisque rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue. Curabitur ullamcorper
+                ultricies nisi. Nam eget dui. Etiam rhoncus. Maecenas tempus, tellus eget condimentum rhoncus, sem quam
+                semper libero, sit amet adipiscing sem neque sed ipsum. Nam quam nunc, blandit vel, luctus pulvinar,
+                hendrerit id, lorem. Maecenas nec odio et ante</p>
+        </div>
+        <div class="additi display">
+            <p><b>Weight: </b> 1kg</p>
+            <p><b>Dimensions: </b> 30 x 30x 50 cm</p>
+        </div>
+        <div class="reviews display">
+            <h2>REVIEWS</h2>
+            <div class="review">
+                <div class="img-name">
+                    <img src="../home-img/fex3.png" alt="">
+                    <div class="name-date-dis">
+                        <div class="name-date">
+                            <span><b>Joan Stanley</b></span>
+                            <span class="date">09-02-2026</span>
+                        </div>
+                        <div class="dis">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur maxime dolorum dolor
+                            exercitationem explicabo optio doloribus magni. Illo dolore harum est placeat modi
+                            temporibus ratione, voluptatem velit. Qui, eveniet repudiandae!
+                        </div>
+                    </div>
+                </div>
+                <div class="img-name">
+                    <img src="../home-img/fex2.png" alt="">
+                    <div class="name-date-dis">
+                        <div class="name-date">
+                            <span><b>Joshua Garcia</b></span>
+                            <span class="date">09-02-2026</span>
+                        </div>
+                        <div class="dis">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur maxime dolorum dolor
+                            exercitationem explicabo optio doloribus magni. Illo dolore harum est placeat modi
+                            temporibus ratione, voluptatem velit. Qui, eveniet repudiandae!
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="add-review">
+                <h1>Add a review</h1>
+                <p>Your email address will not be published. Required fields are marked *</p>
+                <p>Your review *</p>
+                <textarea class="tex-are"></textarea>
+                <p>Name *</p>
+                <input type="text" class="ty-name">
+                <p>Email *</p>
+                <input type="text" class="ty-name">
+                <input type="checkbox">
+                <p>Save my name, email, and website in this browser for the next time I comment.</p>
+                <button class="revw">submit</button>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="related-items">
+        <p class="r-p">related products</p>
+        <section id="products">
+        </section>
+    </section>
+
+    <section id="footer">
+        <div class="cust-serv">
+            <span>Customer Service</span>
+            <ul>
+                <li><a href="#">Help & Contact Us</a></li>
+                <li><a href="#">Returns & Refunds</a></li>
+                <li><a href="#">Online Stores</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </div>
+        <div class="company">
+            <span>company</span>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Order Tracking</a></li>
+                <li><a href="#">FAQ Page</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </div>
+        <div class="social-media">
+            <span>Social Media</span>
+            <ul>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Tumblr</a></li>
+                <li><a href="#">Pinterest</a></li>
+            </ul>
+        </div>
+        <div class="archive">
+            <span>Archive</span>
+            <ul>
+                <li><a href="#">Designer Shoes</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Feature Index</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Help & Support</a></li>
+            </ul>
+        </div>
+        <hr>
+        <div class="copy-pay-link">
+            <div class="copy">© 2026 Qode Interactive, All Rights Reserved || design and developed by
+                <a href="https://github.com/DeveloperNitesh-Rdhi72" target="_blank"><span>@developerNitesh</span></a>
+            </div>
+            <div class="pay"><img src="../home-img/pay.png" alt=""></div>
+            <div class="links">
+                <a href="https://www.instagram.com" target="_blank"><span>INSTAGRAM</span></a>
+                <a href="https://www.facebook.com" target="_blank">
+                    <span>FACEBOOK</span></a>
+            </div>
+        </div>
+    </section>
+
+    <script src="../products.js"></script>
+    <script src="../js/about.js"></script>
+    <script src="../js/cart.js"></script>
+    
+</body>
+
+</html>

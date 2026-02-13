@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@200..900&display=swap');
+
+.pro-detail{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 100px;
+    background-color: white;
+    padding: 40px;
+    height: max-content;
+}
+
+.pro-detail .product-imgs{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 50%;
+    gap: 20px;
+}
+
+.pro-detail .product-imgs img{
+    height: 450px;
+}
+
+.pro-detail .product-imgs .more-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pro-detail .product-imgs .more-img img{
+    height: 80px;
+}
+
+.pro-detail .product-detail{
+    width: 50%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 25px;
+}
+
+.pro-detail .product-detail .name-price{
+    font-family: 'Poppins';
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.pro-detail .product-detail .name-price span{
+    color: gray;
+    font-family: 'Poppins';
+}
+
+.pro-detail .product-detail p{
+    font-family: "Noto Serif SC", serif;
+    color: rgb(90, 89, 89);
+}
+
+.pro-detail .product-detail .input-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pro-detail .product-detail .input-button input{
+    border: 1px solid gray;
+    padding: 15px 30px;
+    outline: none;
+}
+
+.pro-detail .product-detail .input-button button{
+    border: none;
+    padding: 15px 30px;
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    font-family: 'Poppins';
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+
+.pro-detail .product-detail .s-c-k{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.pro-detail .product-detail .s-c-k p{
+    color: gray;
+    font-family: 'Poppins';
+    font-size: 13px;
+    font-family: "Noto Serif SC", serif;
+}
+
+.pro-detail .product-detail .s-c-k p span{
+    color: black;
+}
+
+.description-additional-info-reviews{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.description-additional-info-reviews .sec{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    margin: auto;
+    margin-top: 50px;
+    justify-content: start;
+    flex-wrap: wrap;
+}
+
+.description-additional-info-reviews .sec .opened{
+    background-color: #f73c0d;
+    color: white;
+    cursor: pointer;
+}
+
+.description-additional-info-reviews .sec span{
+    padding: 15px 30px;
+    text-transform: uppercase;
+    color: black;
+    font-family: 'Poppins';
+    letter-spacing: 2px;
+    font-size: 11px;
+    border: 1px solid #80808030;
+    border-bottom: none;
+    cursor: pointer;
+}
+
+.description-additional-info-reviews .sec-text{
+    border-top: 1px solid #80808030;
+    border-bottom: 1px solid #80808030;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: "Playfair Display", serif;
+    padding: 80px 66px;
+}
+
+.description-additional-info-reviews .additi{
+    border-top: 1px solid #80808030;
+    border-bottom: 1px solid #80808030;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: "Poppins";
+    padding: 80px 66px;
+    font-size: 16px;
+}
+
+.description-additional-info-reviews .reviews{
+    border-top: 1px solid #80808030;
+    border-bottom: 1px solid #80808030;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: "Poppins";
+    padding: 60px 66px;
+    font-size: 16px;
+}
+
+.description-additional-info-reviews .reviews h2{
+    font-family: "poppins";
+}
+
+.description-additional-info-reviews .reviews .review{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.description-additional-info-reviews .reviews .img-name{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.description-additional-info-reviews .reviews .img-name img{
+    height: 60px;
+}
+
+.description-additional-info-reviews .reviews .img-name .name-date-dis {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.description-additional-info-reviews .reviews .img-name .name-date-dis .name-date .date{
+    font-size: 12px;
+    color: gray;
+    font-weight: 600;
+}
+
+.description-additional-info-reviews .reviews .img-name .name-date-dis .dis{
+    font-size: 13px;
+    color: #696767;
+    font-weight: 500;
+}
+
+.description-additional-info-reviews .reviews .add-review{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: start;
+    justify-content: center;
+}
+
+.description-additional-info-reviews .reviews .add-review h1{
+    font-weight: light;
+    font-size: 30px;
+}
+
+.description-additional-info-reviews .reviews .add-review p {
+    font-size: 14px;
+    color: gray;
+}
+
+.description-additional-info-reviews .reviews .add-review .tex-are{
+    height: 100px;
+    width: 95%;
+    padding: 15px 15px;
+    font-weight: light;
+    outline: none;
+}
+
+.description-additional-info-reviews .reviews .add-review .ty-name{
+    height: 50px;
+    width: 95%;
+    padding: 15px 15px;
+    outline: none;
+}
+
+.description-additional-info-reviews .reviews .add-review .revw{
+    text-transform: uppercase;
+    font-family: 'Poppins';
+    padding: 15px 30px;
+    border: none;
+    background-color: #f33523;
+    color: white;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.description-additional-info-reviews .display{
+    display: none;
+}
+
+.description-additional-info-reviews .sec-text h2{
+    font-size: 35px;
+    font-weight: 100;
+}
+
+.description-additional-info-reviews .sec-text p{
+    color: gray;
+    line-height: 25px;
+}
+
+.related-items{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    background-color: white;
+    padding: 80px 66px;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.related-items .r-p{
+    padding-left: 20px;
+    font-family: 'Poppins';
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.related-items #products{
+    padding: 0px;
+}
+
+@media (max-width: 1000px) {
+    .pro-detail{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .pro-detail .product-imgs{
+        width: 90%;
+    }
+    .pro-detail .product-detail{
+        width: 90%;
+    }
+}
+
+@media (max-width: 500px) {
+    .pro-detail .product-imgs img{
+        height: 400px;
+    }
+    .pro-detail .product-detail .input-button button{
+        padding: 15px 8px;
+    }
+    .pro-detail .product-detail .input-button input{
+        padding: 15px 10px;
+    }
+}
+
+@media (max-width: 450px) {
+    .pro-detail .product-imgs{
+        display: flex;
+        flex-direction: column;
+        flex-flow: column-reverse;
+    }
+    .pro-detail .product-imgs .more-img{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+    }
+}
+
+@media (max-width: 400px) {
+    .pro-detail .product-detail .input-button button{
+        width: 191px;
+    }
+    .pro-detail .product-detail .input-button{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 10px;
+    }
+}
+
+#header.scrolled {
+    background: conic-gradient(rgba(253, 23, 23, 0.562), black 50%, black 45%, rgba(253, 23, 23, 0.562));
+}
